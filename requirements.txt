@@ -1,0 +1,11 @@
+pypdf
+pymupdf
+sentence-transformers
+google-genai
+scikit-learn
+transformers
+torch
+gradio
+numpy
+pandas
+matplotlib
